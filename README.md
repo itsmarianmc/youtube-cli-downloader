@@ -98,24 +98,11 @@ node ycd.js
 
 You will be prompted to enter a YouTube URL. Paste the URL of a single video or a playlist and press Enter.
 
-The script will fetch all available resolutions and display a numbered list:
+The script will fetch all available resolutions and display them in a numbered list.
 
-```
-Available options:
-0. highest (best available quality per video)
-1. 360p
-2. 480p
-3. 720p
-4. 1080p
-5. 2160p
-6. MP3 (audio only)
+Enter the number for your preferred option and the download will begin.
 
-Choose a number:
-```
-
-Enter the number for your preferred option and the download will begin. A live progress bar shows the current download speed and estimated time remaining.
-
-MP4 downloads select the best available video and audio streams separately, then merge them into a single `.mp4` file using FFmpeg.
+MP4 downloads the selected video and audio streams separately, then merge them into a single `.mp4` file using FFmpeg.
 
 MP3 downloads extract the audio track, convert it to MP3 at maximum quality (VBR 0), and embed metadata and the video thumbnail into the file.
 
@@ -126,7 +113,7 @@ Playlist downloads are supported, but there are a few things to keep in mind:
 
 - Only public playlists from regular YouTube channels work reliably
 - YouTube Mix playlists (auto-generated radio-style playlists) are not supported
-- Private playlists from your own account cannot be accessed without authentication, which this tool does not support
+- Private playlists from your own account cannot be downlaoded
 - For playlists, selecting the highest quality option is recommended, since a specific resolution (e.g. 1080p) may not be available for every video in the list, which can cause individual downloads to fail or fall back to a lower quality
 
 
