@@ -4,7 +4,6 @@ A simple command-line tool to download YouTube videos and playlists as MP4 in va
 
 Thanks to [AmirHaytham/youtube_playlist_downloader](https://github.com/AmirHaytham/youtube_playlist_downloader), which served as the foundation for this project.
 
----
 
 ## Features
 
@@ -18,7 +17,6 @@ Thanks to [AmirHaytham/youtube_playlist_downloader](https://github.com/AmirHayth
 
 *4K availability depends on the source video and your yt-dlp version.*
 
----
 
 ## Requirements
 
@@ -29,7 +27,6 @@ Make sure the following are installed before running the script:
 - [FFmpeg](https://ffmpeg.org/download.html)
 - [Python](https://www.python.org/downloads/) (required by yt-dlp)
 
----
 
 ## Installation
 
@@ -90,7 +87,6 @@ Make sure to use double backslashes (`\\`) in the paths.
 
 Downloaded files are saved to a `./downloads` folder next to the script. This folder is created automatically on first run.
 
----
 
 ## Usage
 
@@ -123,7 +119,6 @@ MP4 downloads select the best available video and audio streams separately, then
 
 MP3 downloads extract the audio track, convert it to MP3 at maximum quality (VBR 0), and embed metadata and the video thumbnail into the file.
 
----
 
 ## Playlists
 
@@ -134,7 +129,6 @@ Playlist downloads are supported, but there are a few things to keep in mind:
 - Private playlists from your own account cannot be accessed without authentication, which this tool does not support
 - For playlists, selecting the highest quality option is recommended, since a specific resolution (e.g. 1080p) may not be available for every video in the list, which can cause individual downloads to fail or fall back to a lower quality
 
----
 
 ## Legal Notice
 
@@ -160,7 +154,6 @@ The author of this tool, itsmarian, provides this software as-is, without any wa
 
 It is your sole responsibility to ensure that your use of this tool complies with the laws of your country and the terms of any platform you interact with.
 
----
 
 ## License
 
